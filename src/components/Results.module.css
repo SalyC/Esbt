@@ -1,0 +1,125 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  backdrop-filter: blur(2px);
+}
+.modal {
+  background: white;
+  padding: 30px;
+  border-radius: 32px;
+  max-width: 700px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.section {
+  margin-bottom: 24px;
+}
+.card {
+  background: #f1f5f9;
+  padding: 16px;
+  border-radius: 16px;
+}
+.divider {
+  margin: 24px 0;
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, #f4b942, #ffffff);
+}
+.whyBtn {
+  background: #f4b942;
+  border: none;
+  color: #1e3c4c;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.exerciseBlock {
+  margin-top: 20px;
+}
+.exerciseForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.formRow {
+  display: flex;
+  flex-direction: column;
+}
+.formRow label {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.formRow select,
+.formRow input {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+}
+.submit {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+}
+.exerciseCards {
+  margin-top: 20px;
+}
+.exerciseCard {
+  background: #fff;
+  border-radius: 20px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+  border-left: 6px solid #f4b942;
+}
+.exerciseName {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e3c4c;
+  margin-bottom: 6px;
+}
+.exerciseDesc {
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+.exerciseMeta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: #5b6f7c;
+}
+.softBadge {
+  background: #fff3cd;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+.emptyState {
+  font-style: italic;
+  color: #888;
+  text-align: center;
+  padding: 20px;
+}

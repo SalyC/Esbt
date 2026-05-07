@@ -1,0 +1,66 @@
+[
+  {"title": "Team Building Pro (офлайн)", "category": "командообразование", "duration": 8, "cost": 80, "targetAudience": "команда", "format": ["offline"], "competencies": ["доверие", "сплочение"], "requirements": ""},
+  {"title": "Онлайн-тимбилдинг", "category": "командообразование", "duration": 4, "cost": 40, "targetAudience": "команда", "format": ["online"], "competencies": ["коммуникации", "удалённая работа"], "requirements": ""},
+  {"title": "Квест сплочения", "category": "командообразование", "duration": 6, "cost": 60, "targetAudience": "смешанная", "format": ["offline"], "competencies": ["решение проблем", "взаимодействие"], "requirements": "помещение"},
+  {"title": "Верёвочный курс", "category": "командообразование", "duration": 8, "cost": 90, "targetAudience": "команда", "format": ["offline"], "competencies": ["доверие", "поддержка"], "requirements": "открытое пространство"},
+
+  {"title": "Лидерство в масштабе", "category": "лидерство", "duration": 16, "cost": 120, "targetAudience": "руководители", "format": ["offline", "hybrid"], "competencies": ["стратегическое мышление", "влияние"], "requirements": ""},
+  {"title": "Эмоциональное лидерство", "category": "лидерство", "duration": 8, "cost": 80, "targetAudience": "руководители", "format": ["offline", "online"], "competencies": ["эмоциональный интеллект", "эмпатия"], "requirements": ""},
+  {"title": "Ситуационное руководство", "category": "лидерство", "duration": 12, "cost": 100, "targetAudience": "менеджеры среднего звена", "format": ["offline"], "competencies": ["гибкость стилей", "оценка сотрудников"], "requirements": ""},
+  {"title": "Лидер как коуч", "category": "лидерство", "duration": 8, "cost": 90, "targetAudience": "руководители", "format": ["online", "hybrid"], "competencies": ["коучинг", "развитие других"], "requirements": ""},
+
+  {"title": "Agile-трансформация", "category": "agile", "duration": 16, "cost": 150, "targetAudience": "IT команда", "format": ["offline", "online"], "competencies": ["Scrum", "Kanban"], "requirements": "Опыт в IT"},
+  {"title": "Scrum Master Advanced", "category": "agile", "duration": 24, "cost": 200, "targetAudience": "IT специалисты", "format": ["offline"], "competencies": ["фасилитация", "эффективность команды"], "requirements": "Базовый Scrum"},
+  {"title": "Agile для не IT", "category": "agile", "duration": 8, "cost": 70, "targetAudience": "смешанная", "format": ["offline", "online"], "competencies": ["гибкие подходы", "адаптация"], "requirements": ""},
+  {"title": "Управление продуктом по Agile", "category": "agile", "duration": 12, "cost": 130, "targetAudience": "менеджеры продуктов", "format": ["hybrid"], "competencies": ["backlog", "приоритеты"], "requirements": ""},
+
+  {"title": "Мастерство продаж", "category": "продажи", "duration": 12, "cost": 90, "targetAudience": "отдел продаж", "format": ["offline", "online"], "competencies": ["переговоры", "закрытие сделок"], "requirements": ""},
+  {"title": "Холодные продажи", "category": "продажи", "duration": 8, "cost": 75, "targetAudience": "менеджеры по продажам", "format": ["offline"], "competencies": ["телефонные переговоры", "уверенность"], "requirements": ""},
+  {"title": "Продажи в B2B", "category": "продажи", "duration": 16, "cost": 140, "targetAudience": "руководители продаж", "format": ["offline"], "competencies": ["стратегия продаж", "ключевые клиенты"], "requirements": ""},
+  {"title": "Переговоры о цене", "category": "продажи", "duration": 4, "cost": 50, "targetAudience": "опытные продавцы", "format": ["online"], "competencies": ["аргументация", "работа с возражениями"], "requirements": ""},
+
+  {"title": "Эффективные коммуникации", "category": "коммуникации", "duration": 8, "cost": 70, "targetAudience": "все сотрудники", "format": ["offline", "online"], "competencies": ["активное слушание", "обратная связь"], "requirements": ""},
+  {"title": "Кросс-функциональное общение", "category": "коммуникации", "duration": 6, "cost": 65, "targetAudience": "смешанная", "format": ["offline"], "competencies": ["межотделовое взаимодействие", "конфликты"], "requirements": ""},
+  {"title": "Мастерство публичных выступлений", "category": "коммуникации", "duration": 12, "cost": 110, "targetAudience": "руководители", "format": ["offline", "hybrid"], "competencies": ["риторика", "презентации"], "requirements": "проектор"},
+  {"title": "Письменная деловая коммуникация", "category": "коммуникации", "duration": 4, "cost": 40, "targetAudience": "все сотрудники", "format": ["online"], "competencies": ["email", "отчёты"], "requirements": ""},
+
+  {"title": "Стратегическое мышление", "category": "стратегия", "duration": 16, "cost": 150, "targetAudience": "топ-менеджмент", "format": ["offline"], "competencies": ["SWOT", "стратегическое планирование"], "requirements": ""},
+  {"title": "Бизнес-планирование", "category": "стратегия", "duration": 12, "cost": 120, "targetAudience": "руководители", "format": ["offline", "online"], "competencies": ["бизнес-модели", "KPI"], "requirements": ""},
+  {"title": "Управление изменениями", "category": "стратегия", "duration": 8, "cost": 100, "targetAudience": "менеджеры среднего звена", "format": ["offline", "hybrid"], "competencies": ["внедрение изменений", "коммуникации"], "requirements": ""},
+
+  {"title": "Тайм-менеджмент 2.0", "category": "управление", "duration": 4, "cost": 45, "targetAudience": "все сотрудники", "format": ["online", "hybrid"], "competencies": ["приоритеты", "планирование"], "requirements": ""},
+  {"title": "Управление проектами", "category": "управление", "duration": 16, "cost": 130, "targetAudience": "менеджеры проектов", "format": ["offline"], "competencies": ["PMBOK", "Agile"], "requirements": ""},
+  {"title": "Основы менеджмента", "category": "управление", "duration": 12, "cost": 90, "targetAudience": "линейные менеджеры", "format": ["offline"], "competencies": ["контроль", "делегирование"], "requirements": ""},
+  {"title": "Эффективные совещания", "category": "управление", "duration": 4, "cost": 40, "targetAudience": "руководители", "format": ["online", "hybrid"], "competencies": ["фасилитация", "регламент"], "requirements": ""},
+
+  {"title": "Адаптивность и стрессоустойчивость", "category": "адаптивность", "duration": 8, "cost": 80, "targetAudience": "все сотрудники", "format": ["offline", "online"], "competencies": ["управление стрессом", "гибкость"], "requirements": ""},
+  {"title": "Resilience: как восстанавливаться", "category": "адаптивность", "duration": 6, "cost": 70, "targetAudience": "руководители", "format": ["hybrid"], "competencies": ["эмоциональный баланс", "ресурсность"], "requirements": ""},
+
+  {"title": "Мотивация команды", "category": "мотивация", "duration": 4, "cost": 50, "targetAudience": "менеджеры", "format": ["online", "offline"], "competencies": ["нематериальная мотивация", "обратная связь"], "requirements": ""},
+  {"title": "Вовлечённость сотрудников", "category": "мотивация", "duration": 8, "cost": 80, "targetAudience": "HR, руководители", "format": ["offline"], "competencies": ["опросы", "программы признания"], "requirements": ""},
+
+  {"title": "Навыки переговоров", "category": "переговоры", "duration": 12, "cost": 100, "targetAudience": "менеджеры по продажам, закупкам", "format": ["offline", "online"], "competencies": ["стратегии переговоров", "манипуляции"], "requirements": ""},
+  {"title": "Жёсткие переговоры", "category": "переговоры", "duration": 8, "cost": 90, "targetAudience": "руководители", "format": ["offline"], "competencies": ["конфликтные ситуации", "давление"], "requirements": ""},
+
+  {"title": "Клиентоориентированность", "category": "клиентоориентированность", "duration": 8, "cost": 70, "targetAudience": "все сотрудники", "format": ["online", "hybrid"], "competencies": ["стандарты сервиса", "эмпатия"], "requirements": ""},
+  {"title": "Работа с претензиями", "category": "клиентоориентированность", "duration": 4, "cost": 50, "targetAudience": "отдел поддержки", "format": ["online"], "competencies": ["решение конфликтов", "лояльность"], "requirements": ""},
+
+  {"title": "ТРИЗ и креативное мышление", "category": "инновации", "duration": 8, "cost": 90, "targetAudience": "инженеры, разработчики", "format": ["offline"], "competencies": ["творчество", "решение задач"], "requirements": ""},
+  {"title": "Дизайн-мышление", "category": "инновации", "duration": 12, "cost": 110, "targetAudience": "смешанная", "format": ["offline", "hybrid"], "competencies": ["прототипирование", "эмпатия"], "requirements": ""},
+
+  {"title": "Эмоциональный интеллект", "category": "эмоциональный интеллект", "duration": 8, "cost": 80, "targetAudience": "все сотрудники", "format": ["offline", "online"], "competencies": ["самоосознанность", "эмпатия"], "requirements": ""},
+  {"title": "Управление конфликтами", "category": "конфликтология", "duration": 8, "cost": 85, "targetAudience": "руководители", "format": ["offline", "hybrid"], "competencies": ["медиация", "переговоры"], "requirements": ""},
+
+  {"title": "Наставничество", "category": "управление", "duration": 8, "cost": 70, "targetAudience": "опытные сотрудники", "format": ["offline"], "competencies": ["передача знаний", "обратная связь"], "requirements": ""},
+  {"title": "Делегирование и контроль", "category": "управление", "duration": 4, "cost": 50, "targetAudience": "менеджеры", "format": ["online", "hybrid"], "competencies": ["распределение задач", "отчётность"], "requirements": ""},
+
+  {"title": "Продажи на выставках", "category": "продажи", "duration": 4, "cost": 60, "targetAudience": "менеджеры по продажам", "format": ["offline"], "competencies": ["стендовая работа", "сбор контактов"], "requirements": ""},
+  {"title": "Цифровой этикет", "category": "коммуникации", "duration": 4, "cost": 40, "targetAudience": "все сотрудники", "format": ["online"], "competencies": ["мессенджеры", "письма"], "requirements": ""},
+  {"title": "Безопасность для руководителей", "category": "стратегия", "duration": 8, "cost": 120, "targetAudience": "топ-менеджмент", "format": ["offline"], "competencies": ["управление рисками", "кризис"], "requirements": ""},
+
+  {"title": "Agile Retrospective", "category": "agile", "duration": 4, "cost": 50, "targetAudience": "IT команда", "format": ["online"], "competencies": ["ретро", "улучшения"], "requirements": ""},
+  {"title": "Владелец продукта", "category": "agile", "duration": 8, "cost": 110, "targetAudience": "менеджеры продуктов", "format": ["offline", "hybrid"], "competencies": ["стратегия продукта", "backlog"], "requirements": ""},
+
+  {"title": "Эффективная презентация", "category": "презентации", "duration": 8, "cost": 90, "targetAudience": "все сотрудники", "format": ["offline", "online"], "competencies": ["PowerPoint", "выступления"], "requirements": "ноутбук"},
+  {"title": "Питчинг стартапа", "category": "презентации", "duration": 4, "cost": 70, "targetAudience": "основатели, менеджеры", "format": ["offline"], "competencies": ["сторителлинг", "инвесторы"], "requirements": ""}
+]

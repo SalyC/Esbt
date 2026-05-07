@@ -1,0 +1,62 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.clearBtn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.item {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+.itemContent {
+  cursor: pointer;
+  flex: 1;
+}
+.date {
+  display: block;
+  font-size: 0.8rem;
+  color: #7f8c8d;
+}
+.deleteBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.closeBtn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #f4b942;
+  color: #1e3c4c;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}

@@ -1,0 +1,60 @@
+.sidebar {
+  width: 260px;
+  background: var(--sidebar-bg);
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+.logo {
+  padding: 25px 20px;
+  border-bottom: 1px solid #444;
+}
+.logo h2 {
+  font-size: 1.4rem;
+  color: var(--primary-light);
+}
+.logo p {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  margin-top: 5px;
+}
+.nav {
+  padding: 20px;
+  flex: 1;
+}
+.nav h3 {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 15px;
+}
+.nav ul {
+  list-style: none;
+}
+.nav li {
+  padding: 8px 0;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #444;
+  opacity: 0.9;
+}
+.historyBtn {
+  margin-top: 30px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    padding: 10px;
+  }
+  .nav,
+  .logo {
+    flex: 1;
+  }
+}

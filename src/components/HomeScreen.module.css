@@ -1,0 +1,60 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 40px 20px;
+  text-align: center;
+}
+.hero {
+  margin-bottom: 40px;
+}
+.title {
+  font-size: 3rem;
+  color: #1e3c4c;
+  margin-bottom: 10px;
+}
+.subtitle {
+  font-size: 1.2rem;
+  color: #5b6f7c;
+  margin-bottom: 20px;
+}
+.description {
+  color: #34495e;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 300px;
+}
+.primaryBtn, .secondaryBtn {
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.primaryBtn {
+  background: #f4b942;
+  color: #1e3c4c;
+}
+.secondaryBtn {
+  background: white;
+  color: #1e3c4c;
+  border: 1px solid #cbd5e1;
+}
+.primaryBtn:hover, .secondaryBtn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.footer {
+  margin-top: 40px;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}

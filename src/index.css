@@ -1,0 +1,11 @@
+:root {
+  --primary: #6c5ce7;
+  --primary-light: #a29bfe;
+  --bg: #f5f6fa;
+  --sidebar-bg: #2d3436;
+  --text: #2d3436;
+  --white: #ffffff;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); }
+button { cursor: pointer; }

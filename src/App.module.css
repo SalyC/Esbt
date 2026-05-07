@@ -1,0 +1,31 @@
+.app { display: flex; min-height: 100vh; background: var(--bg); }
+.main { flex: 1; display: flex; flex-direction: column; background: #f8f9fa; }
+.header { padding: 22px 30px; background: white; display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid #eee; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+.header h1 { font-size: 1.4rem; line-height: 1.2; margin: 0; }
+.modeSwitch { display: flex; gap: 10px; }
+.modeSwitch button { padding: 10px 22px; border: 1px solid #ddd; border-radius: 999px; background: white; font-size: 0.95rem; transition: 0.2s; }
+.modeSwitch button.active, .modeSwitch button:hover { background: var(--primary); color: white; border-color: var(--primary); }
+.content { flex: 1; overflow: hidden; padding: 24px; }
+.mobileMenu { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 999px; }
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.homeBtn {
+  background: transparent;
+  background: #f0f0f0;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.homeBtn:hover {
+  background: #e0e0e0;
+}
+@media (max-width: 768px) {
+  .app { flex-direction: column; }
+  .header { flex-direction: column; align-items: stretch; }
+  .content { padding: 18px; }
+}
